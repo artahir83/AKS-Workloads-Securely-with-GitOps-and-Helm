@@ -163,4 +163,3 @@ jobs:
         git commit -m "Update HelmRelease image tags to ${GITHUB_RUN_NUMBER}"
         git fetch origin
         git rebase origin/main
-        git push
